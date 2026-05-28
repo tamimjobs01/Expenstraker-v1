@@ -1,0 +1,18 @@
+{
+  "name": "HishabKhata | Expense Tracker",
+  "short_name": "HishabKhata",
+  "description": "Premium Expense Tracker PWA for Md. Tanim Iqbal",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#8B5CF6",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
